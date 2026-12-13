@@ -8,7 +8,7 @@ Advisor: Jorge Ortiz
 
 OpenRoute uses a LilyGO T-Display-S3 AMOLED board and a Flutter Android app. The board handles the ride timer and BLE controls. The phone records location data, stores rides and provides campus route planning using BRouter and OpenStreetMap.
 
-# Files
+## Files
 
 - `firmware/`: Arduino sketch and setup notes
 - `mobile_app/`: Flutter Android source
