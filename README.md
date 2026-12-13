@@ -20,5 +20,3 @@ OpenRoute uses a LilyGO T-Display-S3 AMOLED board and a Flutter Android app. The
 The original app export is `data/busch_college-ave_12-12.csv`. `data/busch_to_college_raw.csv` is an identical copy used by the analysis script.
 
 Map data: © OpenStreetMap contributors (https://www.openstreetmap.org/copyright). Routing: BRouter (https://brouter.de/brouter/index.html).
-
-The ride CSV contains timestamped coordinates. Obtain team and rider approval before public release.
