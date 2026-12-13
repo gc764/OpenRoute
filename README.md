@@ -15,7 +15,7 @@ OpenRoute uses a LilyGO T-Display-S3 AMOLED board and a Flutter Android app. The
 - `data/`: raw ride CSV, processed data and summary
 - `analyze_ride.py`: analysis and plotting script
 - `figures/`: report plots
-- `documentation/`: report review draft
+- `documentation/`: report review report
 
 The original app export is `data/busch_college-ave_12-12.csv`. `data/busch_to_college_raw.csv` is an identical copy used by the analysis script.
 
