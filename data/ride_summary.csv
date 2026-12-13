@@ -1,0 +1,20 @@
+metric,value,unit
+Observations,574.0,samples
+Elapsed time,658.897,s
+Recorded distance,1.5324932104229212,mi
+Overall average speed,8.373047012693206,mph
+Mean sampled speed,8.124972155010052,mph
+Maximum sampled speed,18.63217272690582,mph
+Mean reported accuracy,6.636785717376018,m
+Median reported accuracy,6.611000061035156,m
+Minimum reported accuracy,2.6489999294281006,m
+Maximum reported accuracy,9.701000213623049,m
+Reported accuracy <= 10 m,100.0,%
+Mean sampling interval,1.1499075043630018,s
+Maximum sampling interval,2.2949999999999875,s
+Effective sampling frequency,0.8696351630072682,Hz
+Connected observations,574.0,samples
+BLE connected sample fraction,100.0,%
+Missing cells,0.0,cells
+Minimum reported altitude,-26.762001037597656,m
+Maximum reported altitude,-1.292512059211731,m
